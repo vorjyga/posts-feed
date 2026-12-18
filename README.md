@@ -1,5 +1,7 @@
 # Postmark
 
+**[Live demo on Vercel](https://posts-feed-blush.vercel.app/)**
+
 Postmark is a Next.js app for browsing posts from [JSONPlaceholder](https://jsonplaceholder.typicode.com/), saving favorites, and joining discussions. It uses Next.js 16.5.3 with the App Router, React 19, TypeScript in strict mode, and Tailwind CSS 4.
 
 The app serves posts and comments at short URLs like `/post-42` and `/post-42-comments`. Each page has its own server component and supports direct navigation and reloads.
