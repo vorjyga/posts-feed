@@ -1,0 +1,4 @@
+interface:
+  display_name: "Postmark Review"
+  short_description: "Проверка Postmark по ТЗ, маршрутам и Docker"
+  default_prompt: "Проведи $postmark-review и проверь соответствие Postmark тестовому заданию, особенно нестандартные маршруты."

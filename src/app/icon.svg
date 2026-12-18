@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48">
+  <title>Postmark</title>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#f44732"/>
+      <stop offset="1" stop-color="#ffbe59"/>
+    </linearGradient>
+  </defs>
+  <path fill="#f45132" d="
+    M2 0 H6 a2 2 0 0 0 4 0 h4 a2 2 0 0 0 4 0 h4 a2 2 0 0 0 4 0 h4 a2 2 0 0 0 4 0 h4 a2 2 0 0 0 4 0 H46 Q48 0 48 2
+    V6 a2 2 0 0 0 0 4 v4 a2 2 0 0 0 0 4 v4 a2 2 0 0 0 0 4 v4 a2 2 0 0 0 0 4 v4 a2 2 0 0 0 0 4 V46 Q48 48 46 48
+    H42 a2 2 0 0 0-4 0 h-4 a2 2 0 0 0-4 0 h-4 a2 2 0 0 0-4 0 h-4 a2 2 0 0 0-4 0 h-4 a2 2 0 0 0-4 0 H2 Q0 48 0 46
+    V42 a2 2 0 0 0 0-4 v-4 a2 2 0 0 0 0-4 v-4 a2 2 0 0 0 0-4 v-4 a2 2 0 0 0 0-4 v-4 a2 2 0 0 0 0-4 V2 Q0 0 2 0Z"/>
+  <path fill="#fff4d9" d="M5 5h38v38H5z"/>
+  <path fill="url(#sky)" d="M7 7h34v34H7z"/>
+  <circle fill="#fff3b8" cx="31" cy="17" r="6.5"/>
+  <path fill="#a33d4b" d="M19 38 35 20 41 27V41H19Z"/>
+  <path fill="#28253f" d="M7 29 18 14 34 34 41 30V41H7Z"/>
+  <path fill="#fff4d9" d="M10.3 24.5 18 14 27.2 25.5 20.6 22 18 26 15.5 21.5Z"/>
+</svg>
